@@ -64,4 +64,17 @@ called. Each person sees only what their own Windows account may open, and nothi
 Gatekeeper is a commercial product, not open source, and is getting ready for its first pilot.
 More will be shared here when it is ready.
 
+---
+
+### 🔏 sentinelai.no proves itself
+
+Every release of [sentinelai.no](https://sentinelai.no) is signed with the key below, and each release names
+the one before it, so the history cannot be rewritten quietly. Your browser checks the signature by itself.
+This fingerprint is published in three independent places: here, in DNS (`_sentinel-sign.sentinelai.no`)
+and on the site. If all three match, the page you see is the page we published.
+
+```
+Ed25519  8980 8492 86F3 1ABD 3EC7 3EDE 81D7 6CD5
+```
+
 <sub>More tools land here as they are finished.</sub>
