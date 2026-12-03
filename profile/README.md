@@ -1,18 +1,20 @@
 <p align="center">
-  <img src="assets/org_banner.png" alt="Sentinel: small, sharp tools that keep a home rig in line" width="100%">
+  <img src="assets/org_banner.png" alt="Sentinel Armory: local-first tools, measured before they ship" width="100%">
 </p>
 
 <p align="center">
 <a href="https://sentinelai.no"><b>sentinelai.no</b></a> ·
 <a href="#-sentinel-ai-systems"><b>The company</b></a> ·
-<a href="#-in-the-workshop"><b>In the workshop</b></a> ·
+<a href="#-built-and-in-use"><b>Built and in use</b></a> ·
 <a href="#-sentinelaino-proves-itself"><b>Verify our site</b></a>
 </p>
 
-**Sentinel** collects the tools that grow out of keeping one home rig in line: fixes that vendors haven't
-shipped yet, bridges between apps that don't talk to each other, and the small utilities around them.
-Everything here is written down, tested on real hardware before it gets a release, and honest about what
-still doesn't work.
+**Sentinel** is the workshop behind Sentinel AI Systems. Each tool here started the same way: a vendor left
+something broken, locked it to a cloud, or never made two programs talk to each other. Everything is tested
+on real hardware before it gets a release, and we write down what still doesn't work.
+
+**Now:** all new work goes into **Sentinel Gatekeeper**, the document guardian, as it gets ready for its
+first pilot customers. → [sentinelai.no](https://sentinelai.no)
 
 ## At a glance
 
@@ -22,9 +24,9 @@ still doesn't work.
 | 🛰️ | [Sentinel Support server](https://github.com/sentinelarmory/sentinel-support-server) | The server for it: everything through one HTTPS tunnel, zero open ports at home. | AGPL-3.0 |
 | 👁️ | [Sentinel BigEye](https://github.com/sentinelarmory/bigeye-public) | Cheap Wi-Fi cameras without the cloud: local AI, recording, and a live count of every call home. | PolyForm NC |
 | 💡 | [Sentinel Warden](https://github.com/sentinelarmory/sentinel-warden) | Every light on your desk under Corsair iCUE: ASUS Aura and Logitech mice included. | MIT |
-| 🎆 | [Sentinel Greenhorn](https://github.com/sentinelarmory/greenhorn) | The WSL installer for dummies. One `.bat` file, with fireworks and a chiptune. | see repo |
+| 🎆 | [Sentinel Greenhorn](https://github.com/sentinelarmory/greenhorn) | The WSL installer for greenhorns. One `.bat` file, with fireworks and a chiptune. | see repo |
 | 🛡️ | **Sentinel Gatekeeper** | The document guardian. Commercial, getting ready for its first pilot customers. | 🔒 |
-| 🔧 | [**…and eleven more**](#-in-the-workshop) | Tools we build and use every day, not published (yet). | 🔒 |
+| 🔧 | [**…and eleven more**](#-built-and-in-use) | Tools we built and use, not published (yet). | 🔒 |
 
 ---
 
@@ -68,9 +70,10 @@ it walks you through the rest, reboots included. Try `--dry-run` first if you wa
 
 ---
 
-### 🔧 In the workshop
+### 🔧 Built and in use
 
-The tools below are built and in use, but not published. We share what they do, not how they do it.
+Built and running on our own machines, not published. We share what they do, not how they do it.
+They stay closed for now: new work goes into Sentinel Gatekeeper.
 
 #### 🛡️ Sentinel Gatekeeper
 
